@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #111;
+  color: #fff;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)),
+  url("main1.jpg.jpeg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 40px;
+}
+
+.hero-content h1 {
+  font-size: clamp(32px, 5vw, 55px);
+}
+
+.hero-content span {
+  color: #ff2c2c;
+}
+
+.btn {
+  background: #ff2c2c;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  display: inline-block;
+  margin-top: 15px;
+}
+
+/* SERVICES */
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 50px;
+  background: #1b1b1b;
+}
+
+.service-card {
+  background: #222;
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.service-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+
+.why {
+  background: #111;
+  color: white;
+  padding: 25px;
+  text-align: center;
+  border-radius: 8px;
+}
+.why ul{
+  list-style-position: inside;
+  padding: 0;
+}
+
+footer {
+  background: #000;
+  text-align: center;
+  padding: 15px;
+}
+/* PRICING */
+.pricing {
+  padding: 60px;
+  background: #111;
+  text-align: center;
+}
+
+a{
+  color: white;
+  text-decoration: none;
+  
+}
+a:hover{
+  color: orangered;
+  text-decoration: underline;
+ 
+}
+.pricing h2 {
+  margin-bottom: 40px;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.price-card {
+  background: #1f1f1f;
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px solid #333;
+}
+
+.price-card h3 {
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 26px;
+  color: #ff2c2c;
+  margin-bottom: 15px;
+}
+
+.price-card ul {
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+.price-card li {
+  margin: 8px 0;
+}
+
+.price-card.popular {
+  border: 2px solid #ff2c2c;
+  transform: scale(1.05);
+}
+.social-icons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.social-icons a {
+  color: white;
+  font-size: 24px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ff2c2c;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .booking {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    text-align: center;
+  }
+}

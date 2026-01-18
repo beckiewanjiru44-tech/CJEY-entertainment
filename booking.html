@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Your Event</title>
+  <link rel="stylesheet" href="book.css">
+  <script defer src="booking.js"></script>
+</head>
+<body>
+
+<div class="overlay"></div>
+
+<div class="booking-wrapper">
+  <div class="booking-container">
+    <h1>Book Your Event</h1>
+    <p>Fill in the details and we’ll handle the vibes 🎶</p>
+
+    <form id="bookingForm">
+      <input type="text" id="name" placeholder="Full Name" required>
+      <input type="email" id="email" placeholder="Email Address" required>
+      <input type="tel" id="phone" placeholder="Phone Number" required>
+
+      <select id="package" required>
+        <option value="">Select Package</option>
+        <option>MC Services</option>
+        <option>DJ Services</option>
+        <option>Sound System</option>
+        <option>Full Entertainment Package</option>
+      </select>
+
+      <textarea id="details" placeholder="Event Details" rows="4" required></textarea>
+
+      <button type="submit">Send Booking</button>
+    </form>
+  </div>
+</div>
+<div id="successAlert" class="success-alert">
+  <div class="alert-box">
+    <h2>✅ Booking Sent!</h2>
+    <p>Thank you for booking with us. We’ll contact you shortly.</p>
+    <button id="okBtn">OK</button>
+  </div>
+</div>
+</body>
+</html>
